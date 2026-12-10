@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pollysapa.github.io/pollysapa-website/sitemap.xml
